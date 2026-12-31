@@ -1,0 +1,483 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRAMMAR · The Passive Voice</title>
+<style>
+*{box-sizing:border-box}body{--ink:#203b65;--lime:#9ee4ec;margin:0;background:#f3f4ef;color:#192731;font:17px/1.48 system-ui,sans-serif}main{max-width:930px;margin:auto;padding:clamp(10px,3vw,30px)}header,nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:0 0 17px;color:var(--ink)}small,.tag,header{font:bold 13px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase}button,input{font:inherit;color:inherit;border:1px solid #bac7ca;background:white;border-radius:12px;padding:12px 17px;min-height:48px;max-width:100%}button{cursor:pointer;font-weight:650}button:hover:not(:disabled){box-shadow:0 0 0 2px var(--ink)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dc7628;outline-offset:3px}button:disabled{cursor:default;opacity:.63}.primary,.hero{background:var(--ink);color:white;border-color:var(--ink)}.hero,article,section{padding:clamp(16px,3.8vw,36px);border-radius:22px;position:relative;overflow:hidden}.hero{padding-right:32%}svg{position:absolute;width:32%;right:0;top:50%;transform:translateY(-50%);color:var(--lime)}.hero small{color:var(--lime)}.hero button{background:var(--lime);color:var(--ink);border:none}.hero button+button{background:transparent;border:1px solid #fff9;color:white}h1,h2,h3{letter-spacing:-.035em;line-height:1.18;margin:13px 0;overflow-wrap:anywhere}h1{font-size:clamp(34px,5vw,55px)}h2{font-size:clamp(23px,3.1vw,31px)}h3{font-size:21px}p{margin:10px 0 19px}.row{display:flex;flex-wrap:wrap;gap:12px}section,article{background:white;border:1px solid #dde1dc;margin:14px 0}article{flex:1 1 195px;padding:20px;margin-bottom:0}article small,.tag{color:var(--ink)}article p{font-size:15px;margin-bottom:4px}footer{font-size:14px;color:#415360;margin:20px 0}progress{width:100%;height:10px;accent-color:var(--ink)}.options{display:grid;gap:10px;margin:22px 0}.option{display:flex;align-items:center;text-align:left;gap:14px;font-weight:500}.option span{background:#eff2f2;border-radius:7px;padding:4px 10px;font-weight:750;color:var(--ink)}.option:disabled{opacity:1}.yes,.no,.info{padding:14px;border-radius:12px;margin:14px 0;overflow-wrap:anywhere}.yes{background:#def5e8;color:#145136}.no{background:#ffebe5;color:#832e1e}.info{background:#eef2f6}.option.yes,.option.no{margin:0}input{width:100%;margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:650;padding:9px 0}details,hr{border:0;border-top:1px solid #dfe5e4;margin-top:15px}strong,b{font-weight:750}.pill{background:var(--lime);color:var(--ink);padding:6px 12px;border-radius:10px}blockquote{border-left:4px solid var(--ink);margin:18px 0;padding:6px 16px;font-size:19px}label{display:block}.note{color:#495965;font-size:15px}.big{font-size:46px;color:var(--ink);font-weight:850}section{overflow-wrap:anywhere}@media(max-width:570px){.hero{padding:22px}svg{display:none}.row{gap:8px}article{margin-top:8px;flex-basis:100%}button{padding:10px 13px}}@media print{button,header,footer{display:none}section{break-inside:avoid;overflow:visible}body{font-size:12pt;background:white}}
+</style>
+<main><header><span>◆ &nbsp; GRAMMAR &nbsp; / &nbsp; B2–C1</span><span id="clock">SOLO PLAY</span></header><div id="app" tabindex="-1"></div><footer>Individual practice · Scores stay in this tab. Refreshing starts over.</footer></main>
+<script>
+(()=>{
+'use strict';
+const unit=0, data=[
+ {
+  "topic": "Routine",
+  "q": "The lab follows this rule every Friday. All devices ___ before storage.",
+  "term": "are checked",
+  "opts": [
+   "are checked",
+   "were checked",
+   "are checking",
+   "have checked"
+  ],
+  "hint": "were checked",
+  "coll": "Present simple passive",
+  "meaning": "Use am/is/are + past participle for a regular procedure. The devices receive the action.",
+  "example": "The lab follows this rule every Friday. All devices are checked before storage."
+ },
+ {
+  "topic": "Finished past",
+  "q": "The panel announced the winners yesterday. The winners ___ yesterday.",
+  "term": "were announced",
+  "opts": [
+   "were announced",
+   "have been announced",
+   "are announced",
+   "were announcing"
+  ],
+  "hint": "have been announced",
+  "coll": "Past simple passive",
+  "meaning": "A finished time such as yesterday calls for was/were + past participle.",
+  "example": "The panel announced the winners yesterday. The winners were announced yesterday."
+ },
+ {
+  "topic": "In progress now",
+  "q": "The crew are still fixing the stage. It ___ as we speak.",
+  "term": "is being repaired",
+  "opts": [
+   "is being repaired",
+   "has been repaired",
+   "was being repaired",
+   "is repairing"
+  ],
+  "hint": "has been repaired",
+  "coll": "Present continuous passive",
+  "meaning": "Use is being + participle to show that the work is still in progress.",
+  "example": "The crew are still fixing the stage. It is being repaired as we speak."
+ },
+ {
+  "topic": "Past activity",
+  "q": "When the fire alarm rang, technicians were testing the microphones. The microphones ___ at that moment.",
+  "term": "were being tested",
+  "opts": [
+   "were being tested",
+   "had been tested",
+   "were testing",
+   "have been tested"
+  ],
+  "hint": "had been tested",
+  "coll": "Past continuous passive",
+  "meaning": "Were being tested keeps the testing in progress at the past reference point.",
+  "example": "When the fire alarm rang, technicians were testing the microphones. The microphones were being tested at that moment."
+ },
+ {
+  "topic": "Current result",
+  "q": "The portal is open now. All five reports ___ so far this week. Use the present perfect.",
+  "term": "have been uploaded",
+  "opts": [
+   "have been uploaded",
+   "had been uploaded",
+   "have uploaded",
+   "are being uploaded"
+  ],
+  "hint": "had been uploaded",
+  "coll": "Present perfect passive",
+  "meaning": "Have been + participle links the completed uploads to the current week.",
+  "example": "The portal is open now. All five reports have been uploaded so far this week. Use the present perfect."
+ },
+ {
+  "topic": "Earlier event",
+  "q": "By the time I arrived yesterday, someone had already locked the gates. The gates ___.",
+  "term": "had already been locked",
+  "opts": [
+   "had already been locked",
+   "were still being locked",
+   "have already been locked",
+   "had already locked"
+  ],
+  "hint": "were still being locked",
+  "coll": "Past perfect passive",
+  "meaning": "Had been + participle looks back from a later past event.",
+  "example": "By the time I arrived yesterday, someone had already locked the gates. The gates had already been locked."
+ },
+ {
+  "topic": "Future promise",
+  "q": "“We will release the timetable tomorrow.” Keep the promise and the time. The timetable ___ tomorrow.",
+  "term": "will be released",
+  "opts": [
+   "will be released",
+   "will release",
+   "would be released",
+   "will have released"
+  ],
+  "hint": "will release",
+  "coll": "Future passive",
+  "meaning": "Use will be + participle when the timetable receives the action.",
+  "example": "“We will release the timetable tomorrow.” Keep the promise and the time. The timetable will be released tomorrow."
+ },
+ {
+  "topic": "Future deadline",
+  "q": "By noon tomorrow, the judges will have read every entry. Each entry ___ by then. Keep the perfect aspect.",
+  "term": "will have been read",
+  "opts": [
+   "will have been read",
+   "will be read",
+   "would have been read",
+   "will have read"
+  ],
+  "hint": "will be read",
+  "coll": "Future perfect passive",
+  "meaning": "Will have been + participle presents completion from a future viewpoint.",
+  "example": "By noon tomorrow, the judges will have read every entry. Each entry will have been read by then. Keep the perfect aspect."
+ },
+ {
+  "topic": "Requirement",
+  "q": "The rules make written consent compulsory. Consent ___ before filming.",
+  "term": "must be obtained",
+  "opts": [
+   "must be obtained",
+   "may be obtained",
+   "should have been obtained",
+   "must have been obtained"
+  ],
+  "hint": "may be obtained",
+  "coll": "Modal passive",
+  "meaning": "Must be + participle expresses a requirement before a future action.",
+  "example": "The rules make written consent compulsory. Consent must be obtained before filming."
+ },
+ {
+  "topic": "Active choice",
+  "q": "The visitors arrived at eight. Which report keeps the same verb and meaning?",
+  "term": "The visitors arrived at eight.",
+  "opts": [
+   "The visitors arrived at eight.",
+   "The visitors were arriving at eight.",
+   "The visitors had arrived by eight.",
+   "The visitors were brought in at eight."
+  ],
+  "hint": "The visitors were arriving at eight.",
+  "coll": "Intransitive verbs",
+  "meaning": "Arrive takes no direct object here. The simple active reports the event without changing its timing or adding an agent.",
+  "example": "The visitors arrived at eight. Which report keeps the same verb and meaning?"
+ },
+ {
+  "topic": "Agent or tool",
+  "q": "An editor used a pencil to mark the draft. It was marked ___ an editor ___ a pencil.",
+  "term": "by / with",
+  "opts": [
+   "by / with",
+   "with / by",
+   "by / for",
+   "for / with"
+  ],
+  "hint": "with / by",
+  "coll": "Agent and instrument",
+  "meaning": "By identifies who did the work. With introduces the tool.",
+  "example": "An editor used a pencil to mark the draft. It was marked by / with an editor by / with a pencil."
+ },
+ {
+  "topic": "Relevant agent",
+  "q": "Readers need to know which organisation funded the survey. Which version provides that information?",
+  "term": "The survey was funded by the student union.",
+  "opts": [
+   "The survey was funded by the student union.",
+   "The survey was funded last spring.",
+   "The student union was funded by a grant.",
+   "Funding was secured for the survey."
+  ],
+  "hint": "The survey was funded last spring.",
+  "coll": "Information focus",
+  "meaning": "Keep the by-phrase when the identity of the funder matters.",
+  "example": "Readers need to know which organisation funded the survey. Which version provides that information?"
+ },
+ {
+  "topic": "Uncertain report",
+  "q": "People believe that the painting is genuine. Which version keeps the belief and the present time?",
+  "term": "The painting is believed to be genuine.",
+  "opts": [
+   "The painting is believed to be genuine.",
+   "The painting is believed to have been genuine.",
+   "The painting has been proved genuine.",
+   "The painting was believed to be genuine."
+  ],
+  "hint": "The painting is believed to have been genuine.",
+  "coll": "Personal reporting passive",
+  "meaning": "Is believed to be presents a current belief about a current state. Proved would raise the certainty.",
+  "example": "People believe that the painting is genuine. Which version keeps the belief and the present time?"
+ },
+ {
+  "topic": "Earlier claim",
+  "q": "Experts now think the writer left in 2019. Which version preserves both time references?",
+  "term": "The writer is thought to have left in 2019.",
+  "opts": [
+   "The writer is thought to have left in 2019.",
+   "The writer was thought to leave in 2019.",
+   "The writer is expected to leave in 2019.",
+   "The writer was known to have left in 2019."
+  ],
+  "hint": "The writer was thought to leave in 2019.",
+  "coll": "Perfect infinitive",
+  "meaning": "Is thought reports the current view. To have left locates the departure earlier.",
+  "example": "Experts now think the writer left in 2019. Which version preserves both time references?"
+ },
+ {
+  "topic": "Reporting a possibility",
+  "q": "The committee reports that costs may rise. Which impersonal version preserves uncertainty?",
+  "term": "It is reported that costs may rise.",
+  "opts": [
+   "It is reported that costs may rise.",
+   "It is reported that costs will rise.",
+   "It was reported that costs had risen.",
+   "It has been confirmed that costs rose."
+  ],
+  "hint": "It is reported that costs will rise.",
+  "coll": "Impersonal reporting",
+  "meaning": "It is reported that keeps the source in the background. May preserves uncertainty.",
+  "example": "The committee reports that costs may rise. Which impersonal version preserves uncertainty?"
+ },
+ {
+  "topic": "Arranged service",
+  "q": "I paid a technician to fix my tablet. Which version makes the service arrangement explicit?",
+  "term": "I had my tablet repaired.",
+  "opts": [
+   "I had my tablet repaired.",
+   "I had repaired my tablet.",
+   "I was repairing my tablet.",
+   "I had my tablet to repair."
+  ],
+  "hint": "I had repaired my tablet.",
+  "coll": "Causative have",
+  "meaning": "Have + object + past participle can describe a service you arrange. Had repaired on its own is past perfect active.",
+  "example": "I paid a technician to fix my tablet. Which version makes the service arrangement explicit?"
+ },
+ {
+  "topic": "Unexpected event",
+  "q": "“I got locked out during the livestream.” What does this mean here?",
+  "term": "I unexpectedly found myself unable to get in.",
+  "opts": [
+   "I unexpectedly found myself unable to get in.",
+   "I arranged for a technician to lock the door.",
+   "I locked someone else out.",
+   "I managed to unlock the door."
+  ],
+  "hint": "I arranged for a technician to lock the door.",
+  "coll": "Get-passive",
+  "meaning": "Get + participle often highlights a change affecting someone, especially in conversation.",
+  "example": "“I got locked out during the livestream.” What does this mean here?"
+ },
+ {
+  "topic": "Two objects",
+  "q": "The college offered Linh a grant. Which version makes Linh the subject and keeps the offer distinct from acceptance?",
+  "term": "Linh was offered a grant.",
+  "opts": [
+   "Linh was offered a grant.",
+   "Linh was awarded a grant.",
+   "Linh accepted a grant.",
+   "Linh was asked to offer a grant."
+  ],
+  "hint": "Linh was awarded a grant.",
+  "coll": "Recipient passive",
+  "meaning": "Offer allows either object to become the subject. An offer does not establish acceptance.",
+  "example": "The college offered Linh a grant. Which version makes Linh the subject and keeps the offer distinct from acceptance?"
+ },
+ {
+  "topic": "Unnecessary action",
+  "q": "The team printed every page, although a PDF was enough. Which wording explicitly shows the unnecessary action happened?",
+  "term": "The pages need not have been printed.",
+  "opts": [
+   "The pages need not have been printed.",
+   "The pages must not be printed.",
+   "The pages could be printed.",
+   "The pages should be printed."
+  ],
+  "hint": "The pages must not be printed.",
+  "coll": "Perfect modal passive",
+  "meaning": "Need not have been + participle marks an action that took place unnecessarily.",
+  "example": "The team printed every page, although a PDF was enough. Which wording explicitly shows the unnecessary action happened?"
+ },
+ {
+  "topic": "Ongoing report",
+  "q": "People say the band is rehearsing now. Which version keeps the activity in progress?",
+  "term": "The band is said to be rehearsing now.",
+  "opts": [
+   "The band is said to be rehearsing now.",
+   "The band is said to have rehearsed earlier.",
+   "The band was said to rehearse daily.",
+   "The band is expected to rehearse later."
+  ],
+  "hint": "The band is said to have rehearsed earlier.",
+  "coll": "Continuous infinitive",
+  "meaning": "To be rehearsing preserves the ongoing action alongside the present reporting verb.",
+  "example": "People say the band is rehearsing now. Which version keeps the activity in progress?"
+ },
+ {
+  "topic": "Proofreading",
+  "q": "The editor should have checked the figures before publication. The figures ___ before publication. (SHOULD, CHECK)",
+  "term": "should have been checked",
+  "opts": null,
+  "hint": "Use four words. Place the perfect auxiliary before the passive auxiliary.",
+  "coll": "Perfect modal passive",
+  "meaning": "Should have been checked expresses criticism of a past omission.",
+  "example": "The editor should have checked the figures before publication. The figures should have been checked before publication. (SHOULD, CHECK)"
+ },
+ {
+  "topic": "Selection",
+  "q": "Mai hopes the panel will select her. Mai hopes ___ by the panel. (SELECT)",
+  "term": "to be selected",
+  "opts": null,
+  "hint": "Use a three-word passive infinitive after hopes.",
+  "coll": "Passive infinitive",
+  "meaning": "Mai receives the action. Hope takes a to-infinitive here.",
+  "example": "Mai hopes the panel will select her. Mai hopes to be selected by the panel. (SELECT)"
+ },
+ {
+  "topic": "Online privacy",
+  "q": "I dislike it when people tag me in photos. I dislike ___ in photos. (TAG)",
+  "term": "being tagged",
+  "opts": null,
+  "hint": "Use two words after dislike.",
+  "coll": "Passive gerund",
+  "meaning": "Dislike takes an -ing form. Being tagged makes the speaker the recipient.",
+  "example": "I dislike it when people tag me in photos. I dislike being tagged in photos. (TAG)"
+ },
+ {
+  "topic": "Recollection",
+  "q": "He denied that anyone had warned him earlier. He denied ___ earlier. (WARN, perfect passive)",
+  "term": "having been warned",
+  "opts": null,
+  "hint": "Use three words beginning with having.",
+  "coll": "Perfect passive gerund",
+  "meaning": "Having been warned places the alleged warning before the denial.",
+  "example": "He denied that anyone had warned him earlier. He denied having been warned earlier. (WARN, perfect passive)"
+ },
+ {
+  "topic": "Club rules",
+  "q": "The coach made us repeat the drill. We ___ the drill. (MAKE, REPEAT)",
+  "term": "were made to repeat",
+  "opts": null,
+  "hint": "Use four words and keep the past simple.",
+  "coll": "Passive of make",
+  "meaning": "Active make takes a bare infinitive. In the passive, restore to before repeat.",
+  "example": "The coach made us repeat the drill. We were made to repeat the drill. (MAKE, REPEAT)"
+ },
+ {
+  "topic": "Looking after guests",
+  "q": "Volunteers will look after the visitors. The visitors ___ by volunteers. (WILL, LOOK)",
+  "term": "will be looked after",
+  "opts": null,
+  "hint": "Keep the preposition in this four-word phrase.",
+  "coll": "Prepositional passive",
+  "meaning": "The preposition after stays attached to look in the passive.",
+  "example": "Volunteers will look after the visitors. The visitors will be looked after by volunteers. (WILL, LOOK)"
+ },
+ {
+  "topic": "Music festival",
+  "q": "Someone is going to announce the line-up tonight. The line-up ___ tonight. (GOING, ANNOUNCE)",
+  "term": "is going to be announced",
+  "opts": null,
+  "hint": "Use five words for the planned announcement.",
+  "coll": "Planned future",
+  "meaning": "Keep is going to and follow it with the passive infinitive be announced.",
+  "example": "Someone is going to announce the line-up tonight. The line-up is going to be announced tonight. (GOING, ANNOUNCE)"
+ },
+ {
+  "topic": "Photo service",
+  "q": "A photographer took my graduation photos for me yesterday. I ___ yesterday. (GET, my graduation photos, TAKE)",
+  "term": "got my graduation photos taken",
+  "opts": null,
+  "hint": "Use the past of get, then the object, then a participle.",
+  "coll": "Causative get",
+  "meaning": "Got + object + participle describes arranging for another person to perform a service.",
+  "example": "A photographer took my graduation photos for me yesterday. I got my graduation photos taken yesterday. (GET, my graduation photos, TAKE)"
+ },
+ {
+  "topic": "Missed opportunity",
+  "q": "With a backup, we could have saved the footage. With a backup, the footage ___. (COULD, SAVE)",
+  "term": "could have been saved",
+  "opts": null,
+  "hint": "Use four words for an unrealised possibility.",
+  "coll": "Unrealised past possibility",
+  "meaning": "Could have been saved keeps both the hypothetical meaning and the earlier time.",
+  "example": "With a backup, we could have saved the footage. With a backup, the footage could have been saved. (COULD, SAVE)"
+ },
+ {
+  "topic": "Formal request",
+  "q": "The organisers request that each entry be signed. They request that each entry ___ before submission. (SIGN, passive subjunctive)",
+  "term": "be signed",
+  "opts": null,
+  "hint": "Use the two-word base form after a formal request.",
+  "coll": "Mandative passive",
+  "meaning": "The formal subjunctive uses be for every subject. Should be signed is an alternative construction outside this cue.",
+  "example": "The organisers request that each entry be signed. They request that each entry be signed before submission. (SIGN, passive subjunctive)"
+ }
+];
+const $=id=>document.getElementById(id),app=$('app');
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=x=>x.toLowerCase().trim().replace(/[‐‑–—-]/g,' ').replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim().replace(/\b(labor|scrutinize|short list|data set|tradeoff)\b/g,w=>({'labor':'labour','scrutinize':'scrutinise','short list':'shortlist','data set':'dataset','tradeoff':'trade off'}[w]||w));
+const labels=unit?['Meaning match','Definition detective','In context']:['Build the form','Choose the meaning','Rewrite the message'];
+const guides=unit?['Match English and Vietnamese in both directions.','Identify the term from its English definition.','Supply the glossary entry in a new situation.']:['Choose the right tense, aspect and voice.','Compare meanings and decide who does what.','Type a passive or related structure using the cues.'];
+let rounds,r,i,log,deck,idx,flipped,clock,wait,phase,practice,streak,best,marked=new Set();
+function view(h){app.innerHTML=h;app.focus({preventScroll:true});window.scrollTo(0,0)}
+function bind(id,fn){$(id).onclick=fn}
+function home(){
+ clearInterval(clock);clearInterval(wait);$('clock').textContent='SOLO PLAY';
+ view(`<div class="hero"><svg viewBox="0 0 260 285" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2">${Array.from({length:12},(_,j)=>`<rect x="52" y="42" width="156" height="200" rx="34" transform="rotate(${j*10} 130 142)"/>`).join('')}</g><circle cx="130" cy="142" r="56" fill="currentColor"/><path d="M103 144l18 18 37-42" fill="none" stroke="#203b65" stroke-width="10" stroke-linecap="round"/></svg><small>30 cards &nbsp; / &nbsp; 3 rounds</small><h1>The Passive Voice</h1><p>Edit student news and research reports. Decide what to emphasise and keep the timing precise.</p><div class="row"><button id="study">Study cards</button><button id="play">Start challenge →</button></div></div>
+ <div class="row">${labels.map((l,j)=>`<article><small>0${j+1} · ${10*(j+1)} points</small><h3>${l}</h3><p>${guides[j]}</p></article>`).join('')}</div>
+ <section><b>How to play</b><p>Try the cards first, then tackle ten questions per round. Earn up to 60 points and build a streak. Hints are free. After each round, review for at least 10 seconds before continuing.</p>
+ <label>Practice timer &nbsp;<select id="limit" style="font:inherit;padding:7px"><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="0">Off</option></select></label><div class="note">You can keep playing when time runs out.</div></section>`);
+ bind('study',()=>{deck=shuffle(data);idx=0;flipped=false;card()});bind('play',start)
+}
+function facts(x){return `${unit?`<div lang="vi"><b>${x.vi}</b></div><p>${x.ipa}</p><div>${x.meaning}</div><p><b>Word partners</b> · ${x.coll}</p>`:`<b>${x.coll}</b><p>${x.meaning}</p>`}<blockquote>${!unit&&!x.q.includes("___")?x.term:x.example}</blockquote>`}
+function card(){
+ const x=deck[idx];view(`<nav><button id="back">← Menu</button><b>Card ${idx+1} / ${deck.length}</b><button id="mix">Shuffle</button></nav><section><small>Recall before revealing</small><h1>${unit?x.term:x.topic}</h1>${flipped?facts(x):unit?'Give the Vietnamese meaning and a natural English collocation.':x.q}<p><button class="primary" id="flip">${flipped?'Hide':'Reveal'} answer</button></p><nav><button id="prev">← Previous</button><button id="mark">${marked.has(x)?'★ Saved':'☆ Save'} · ${marked.size}</button><button id="next">Next →</button></nav></section><button id="saved" ${marked.size?'':'disabled'}>Study saved cards</button> <button id="all">All cards</button>`);
+ const move=n=>{idx=(n+deck.length)%deck.length;flipped=false;card()};
+ bind('flip',()=>{flipped=!flipped;card()});bind('back',home);bind('next',()=>move(idx+1));bind('prev',()=>move(idx-1));bind('mark',()=>{marked.has(x)?marked.delete(x):marked.add(x);card()});bind('mix',()=>{deck=shuffle(deck);move(0)});bind('saved',()=>{deck=[...marked];move(0)});bind('all',()=>{deck=data;move(0)})
+}
+function positions(){let a;do{a=shuffle([0,1,2,3,0,1,2,3,...shuffle([0,1,2,3]).slice(0,2)])}while(a.some((v,k)=>v===a[k+1]&&v===a[k+2]));return a}
+function start(){
+ let mins=+$('limit').value;clearInterval(clock);$('clock').textContent='UNTIMED';
+ if(mins){let end=Date.now()+mins*60000;function tick(){let s=Math.max(0,Math.ceil((end-Date.now())/1000));$('clock').textContent=s?Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'TIME · KEEP PLAYING';if(!s)clearInterval(clock)}tick();clock=setInterval(tick,500)}
+ log=[];r=i=best=streak=0;practice=false;
+ const pool=unit?shuffle(data):data;
+ rounds=labels.map((_,j)=>{let pos=positions();return shuffle(pool.slice(j*10,j*10+10)).map((x,k)=>{
+ let vn=unit&&!j&&k%2===0,field=vn?'vi':'term',key=x[field],q=unit?(j===0?(vn?x.term:x.vi):j===1?x.meaning:x.q):x.q;
+ let opts=[];
+ if(j<2){
+ if(unit){let other=shuffle(data.filter(y=>y!==x)),type=y=>y.ipa.split('·').pop().trim();other.sort((a,b)=>Number(type(b)===type(x))-Number(type(a)===type(x)));opts=other.slice(0,3).map(y=>y[field])}
+ else opts=shuffle(x.opts.slice(1));
+ opts.splice(pos[k],0,key)}
+ return {x,q,key,opts,j,k}
+ })});question()
+}
+const score=()=>log.reduce((s,m)=>s+(m.ok?m.t.j+1:0),0);
+function question(){
+ phase='answer';const t=rounds[r][i],{x,q,key,opts,j}=t;
+ view(`<nav><small>${practice?'Correction round':'Round '+(r+1)+' / 3'} · ${labels[j]}</small><b>${score()} / 60 &nbsp; · &nbsp; ${streak} in a row</b></nav><progress value="${i}" max="${rounds[r].length}"></progress><section><div class="line"><span class="tag">Question ${i+1} of ${rounds[r].length}</span><span class="pill">${practice?'Retry':(j+1)+' pt'+(j?'s':'')}</span></div><p class="note">${guides[j]}</p><h2>${q}</h2>
+ ${opts.length?`<div class="options">${opts.map((o,k)=>`<button class="option" data-k="${k}"><span>${'ABCD'[k]}</span>${o}</button>`).join('')}</div>`:`<form><label>Type only the missing words<input maxlength="160" required autocomplete="off" spellcheck="false" id="input"></label><details><summary>Hint</summary>${unit?x.vi+' · '+key.split(' ').map(w=>w[0]+'…').join(' '):x.hint}</details><p><button class="primary">Check answer</button></p></form>`}<div role="status" id="fb"></div></section>`);
+ document.querySelectorAll('.option').forEach(b=>b.onclick=()=>check(opts[b.dataset.k]));
+ if(!opts.length)document.querySelector('form').onsubmit=e=>{e.preventDefault();check($('input').value.trim())};
+ function check(raw){
+ if(phase!=='answer'||!raw)return;
+ phase='feedback';let ok=norm(raw)===norm(key)||unit&&key==='take initiative'&&norm(raw)==='take the initiative';ok=!!ok;
+ if(!practice){log.push({t,raw,ok});streak=ok?streak+1:0;best=Math.max(best,streak)}else if(ok)t.fixed=true;
+ document.querySelectorAll('section button,section input').forEach(b=>{b.disabled=true;if(b.dataset.k!=null){let v=opts[b.dataset.k];if(v===key)b.classList.add('yes');else if(v===raw)b.classList.add('no')}});
+ $('fb').innerHTML=`<div class="${ok?'yes':'no'}"><b>${ok?'✓ Correct':'✗ Try this'} · ${key}</b> &nbsp; ${practice?'':score()+' / 60'}</div>${unit?'<h3>'+x.term+'</h3>':''}${facts(x)}<button class="primary" id="next">${i+1===rounds[r].length?'Review':'Next question'} →</button>`;
+ bind('next',()=>{if(phase!=='feedback')return;phase='move';if(++i<rounds[r].length)question();else if(practice)finish();else review()});
+ $('fb').scrollIntoView({block:'nearest'})
+ }
+}
+function corrections(rows){return rows.map(({t,raw})=>`<section><small>${labels[t.j]} · Q${t.k+1} ${t.fixed?'· Corrected on retry':''}</small><h3>${t.q}</h3><div class="no">Your answer · ${esc(raw)}</div><div class="yes">Target · ${t.key}</div>${facts(t.x)}</section>`).join('')||'<p>All answers correct.</p>'}
+function review(){
+ phase='review';let rows=log.filter(m=>m.t.j===r),miss=rows.filter(m=>!m.ok);
+ view(`<section><small>Round ${r+1} · ${labels[r]}</small><div class="big">${10-miss.length}/10 correct</div><p>Score so far · ${score()} / 60</p><button class="primary" disabled id="go">Review · 10s</button></section>${corrections(miss)}`);
+ let due=Date.now()+10000;clearInterval(wait);wait=setInterval(()=>{let s=Math.ceil((due-Date.now())/1000);if(s>0){$('go').textContent='Review · '+s+'s';return}clearInterval(wait);$('go').disabled=false;$('go').textContent=r===2?'See results':'Continue →'},200);
+ bind('go',()=>{if(phase!=='review'||$('go').disabled)return;phase='move';if(r===2)finish();else{r++;i=0;question()}})
+}
+function finish(){
+ phase='done';clearInterval(clock);clearInterval(wait);$('clock').textContent='COMPLETE';
+ let miss=log.filter(m=>!m.ok),todo=miss.filter(m=>!m.t.fixed);
+ view(`<section><small>The Passive Voice · First attempt</small><div class="big">${score()} / 60</div><b>Best streak · ${best} &nbsp; / &nbsp; Corrected on retry · ${miss.length-todo.length}</b>${labels.map((l,j)=>`<p>${l} · ${log.filter(m=>m.t.j===j&&m.ok).length*(j+1)} / ${10*(j+1)}</p>`).join('')}<div class="row"><button class="primary" id="retry" ${todo.length?'':'disabled'}>Retry missed (${todo.length})</button><button id="again">New game</button><button id="print">Print results</button></div></section><h2>Corrections · ${miss.length}</h2>${corrections(miss)}`);
+ bind('print',()=>window.print());bind('again',home);bind('retry',()=>{practice=true;streak=0;r=i=0;rounds=[shuffle(todo.map(m=>m.t))];rounds[0].forEach(t=>t.opts=shuffle(t.opts));$('clock').textContent='PRACTICE';question()})
+}
+home()
+})();
+</script></html>
